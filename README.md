@@ -20,9 +20,3 @@ Libraries:
   - `numpy`, `pandas` (data handling)  
   - `matplotlib`, `seaborn` (visualization)  
   - `sounddevice` / `pyaudio` (real-time recording)  
-
-## ⚙️ Installation
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/speech-emotion-recognition.git
-   cd speech-emotion-recognition
